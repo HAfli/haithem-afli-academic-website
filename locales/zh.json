@@ -5912,6 +5912,11 @@
    "src": "Milestone",
    "t": "里程碑",
    "status": "ai-assisted"
+  },
+  "b4e2504717ee": {
+   "src": "{1/} peer-reviewed publications · {2/} total research outputs.",
+   "t": "同行评审论文 {1/} 篇 · 科研成果共 {2/} 项。",
+   "status": "ai-assisted"
   }
  }
 }

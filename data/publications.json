@@ -56,16 +56,20 @@
     "Houda Bouamor",
     "Haithem Afli"
    ],
-   "venue": "AACL 2026",
+   "venue": "Proceedings of the 15th International Joint Conference on Natural Language Processing and the 5th Conference of the Asia-Pacific Chapter of the Association for Computational Linguistics (Volume 1: Long Papers)",
    "type": "conference",
-   "status": "forthcoming",
-   "url": "https://hafli.github.io/cultural-adaptation-nlp/aacl2026.html",
+   "status": "published",
+   "url": "https://aclanthology.org/2026.aacl-long.249/",
    "themes": [
     "evaluation",
     "multilingual"
    ],
-   "verified": "Author-confirmed 2026-11-02: to appear in the AACL 2026 proceedings (expected mid-November 2026). No DOI, pages or Anthology ID yet — update to published from the official record.",
-   "id": "pub:2026-structural-cultural-llm-judge-aacl"
+   "verified": "acl_anthology, openalex 2026-12-10: published (academic-profile monitor; status changed after owner approval). Previously: Author-confirmed 2026-11-02: to appear in the AACL 2026 proceedings (expected mid-November 2026). No DOI, pages or Anthology ID yet — update to published from the official record.",
+   "id": "pub:2026-structural-cultural-llm-judge-aacl",
+   "anthology_id": "2026.aacl-long.249",
+   "doi": "10.18653/2026.aacl-long.249",
+   "pages": "5555–5588",
+   "publisher": "Association for Computational Linguistics"
   },
   {
    "year": 2026,

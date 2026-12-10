@@ -1,7 +1,7 @@
 {
- "build_date": "2026-11-03",
+ "build_date": "2026-12-10",
  "base_url": "https://hafli.github.io/haithem-afli-academic-website",
- "duration_sec": 0.081,
+ "duration_sec": 0.082,
  "pages": [
   "about.html",
   "analytics-map.html",
@@ -472,6 +472,8 @@
   "https://aclanthology.org/2025.findings-emnlp.997/",
   "https://aclanthology.org/2025.wacl-1.5.bib",
   "https://aclanthology.org/2025.wacl-1.5/",
+  "https://aclanthology.org/2026.aacl-long.249.bib",
+  "https://aclanthology.org/2026.aacl-long.249/",
   "https://aclanthology.org/2026.eacl-long.130.bib",
   "https://aclanthology.org/2026.eacl-long.130/",
   "https://aclanthology.org/2026.emnlp-main.1044.bib",
@@ -544,6 +546,7 @@
   "https://doi.org/10.1145/3293339.3293346",
   "https://doi.org/10.1186/s12866-021-02281-4",
   "https://doi.org/10.1515/pralin-2016-0016",
+  "https://doi.org/10.18653/2026.aacl-long.249",
   "https://doi.org/10.18653/2026.emnlp-main.1044",
   "https://doi.org/10.18653/2026.findings-emnlp.1992",
   "https://doi.org/10.3389/fgene.2022.812828",
@@ -556,7 +559,6 @@
   "https://github.com/HAfli/haithem-afli-academic-website/blob/main/docs/research-assistant.md",
   "https://hafli.github.io/comp9085-ml-biology/",
   "https://hafli.github.io/cultural-adaptation-nlp/",
-  "https://hafli.github.io/cultural-adaptation-nlp/aacl2026.html",
   "https://hafli.github.io/dynamic-nlp-evaluation/",
   "https://hafli.github.io/haithem-afli-academic-website/about.html",
   "https://hafli.github.io/haithem-afli-academic-website/analytics-map.html",
@@ -645,5 +647,5 @@
   "https://x.com/AfliHaithem"
  ],
  "broken_references": [],
- "total_site_bytes": 22066621
+ "total_site_bytes": 12681898
 }

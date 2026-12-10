@@ -5912,6 +5912,11 @@
    "src": "Milestone",
    "t": "Étape",
    "status": "ai-assisted"
+  },
+  "b4e2504717ee": {
+   "src": "{1/} peer-reviewed publications · {2/} total research outputs.",
+   "t": "{1/} publications évaluées par les pairs · {2/} travaux de recherche au total.",
+   "status": "ai-assisted"
   }
  }
 }
