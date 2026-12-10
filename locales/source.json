@@ -3229,15 +3229,6 @@
     "collections.html"
    ]
   },
-  "1f5316f0b173": {
-   "src": "{1/} {2}— Forthcoming — {3/} (scheduled to appear in the proceedings), 2026{/2}",
-   "pages": [
-    "collections.html",
-    "index.html",
-    "theme-evaluation.html",
-    "theme-multilingual.html"
-   ]
-  },
   "4072abad4b3c": {
    "src": "AI for Health & Biology {1/}",
    "pages": [
@@ -5399,12 +5390,6 @@
     "index.html"
    ]
   },
-  "349f5ff3eee4": {
-   "src": "Forthcoming:",
-   "pages": [
-    "index.html"
-   ]
-  },
   "36b424779014": {
    "src": "{1}Cultural Adaptation in NLP{/1} {2}— culturally grounded multilingual language models, cultural reasoning and evaluation.{/2}",
    "pages": [
@@ -6695,12 +6680,6 @@
     "publications.html"
    ]
   },
-  "1e2e7604246c": {
-   "src": "{1/} {2}Conference paper{/2} {3}Forthcoming — {4/}{/3}",
-   "pages": [
-    "publications.html"
-   ]
-  },
   "1f889642352b": {
    "src": "Workshop papers",
    "pages": [
@@ -6881,6 +6860,12 @@
     "publications.html"
    ]
   },
+  "b4e2504717ee": {
+   "src": "{1/} peer-reviewed publications · {2/} total research outputs.",
+   "pages": [
+    "publications.html"
+   ]
+  },
   "b8b9ed1d3dae": {
    "src": "{1/} {2}… +5 more{/2}. {3/}, 2021. · {4/}",
    "pages": [
@@ -6901,18 +6886,6 @@
   },
   "bce06414177f": {
    "src": "Search",
-   "pages": [
-    "publications.html"
-   ]
-  },
-  "bd0bb7fea37a": {
-   "src": "{1/} peer-reviewed publications · {2/} forthcoming · {3/} total research outputs.",
-   "pages": [
-    "publications.html"
-   ]
-  },
-  "c22aa1a76f67": {
-   "src": "{1/}. {2/} (scheduled to appear in the proceedings), 2026.",
    "pages": [
     "publications.html"
    ]
@@ -6949,12 +6922,6 @@
   },
   "e00d3829bff0": {
    "src": "{1/} {2}… +9 more{/2}. {3/}, 2016.",
-   "pages": [
-    "publications.html"
-   ]
-  },
-  "e192b84c47f3": {
-   "src": "Forthcoming papers {1/}",
    "pages": [
     "publications.html"
    ]
@@ -9314,12 +9281,6 @@
   },
   "b23ed0988c43": {
    "src": "A chronological timeline of Dr Haithem Afli's publications, roles and milestones.",
-   "pages": [
-    "timeline.html"
-   ]
-  },
-  "b52ea47f049a": {
-   "src": "{1}publication{/1} {2/} {3}— Forthcoming — {4/} (scheduled to appear in the proceedings){/3}",
    "pages": [
     "timeline.html"
    ]

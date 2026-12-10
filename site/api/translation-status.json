@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-03",
+ "generated": "2026-12-10",
  "live": [
   "fr",
   "ar",
@@ -11,50 +11,50 @@
  ],
  "languages": {
   "fr": {
-   "segments_translated": 3450,
-   "segments_total": 3450,
+   "segments_translated": 3441,
+   "segments_total": 3441,
    "pages_complete": 56,
    "pages_total": 56,
    "incomplete": {}
   },
   "ar": {
-   "segments_translated": 3450,
-   "segments_total": 3450,
+   "segments_translated": 3441,
+   "segments_total": 3441,
    "pages_complete": 56,
    "pages_total": 56,
    "incomplete": {}
   },
   "tr": {
-   "segments_translated": 3450,
-   "segments_total": 3450,
+   "segments_translated": 3441,
+   "segments_total": 3441,
    "pages_complete": 56,
    "pages_total": 56,
    "incomplete": {}
   },
   "ga": {
-   "segments_translated": 3450,
-   "segments_total": 3450,
+   "segments_translated": 3441,
+   "segments_total": 3441,
    "pages_complete": 56,
    "pages_total": 56,
    "incomplete": {}
   },
   "es": {
-   "segments_translated": 3450,
-   "segments_total": 3450,
+   "segments_translated": 3441,
+   "segments_total": 3441,
    "pages_complete": 56,
    "pages_total": 56,
    "incomplete": {}
   },
   "pt": {
-   "segments_translated": 3450,
-   "segments_total": 3450,
+   "segments_translated": 3441,
+   "segments_total": 3441,
    "pages_complete": 56,
    "pages_total": 56,
    "incomplete": {}
   },
   "zh": {
-   "segments_translated": 3450,
-   "segments_total": 3450,
+   "segments_translated": 3441,
+   "segments_total": 3441,
    "pages_complete": 56,
    "pages_total": 56,
    "incomplete": {}
