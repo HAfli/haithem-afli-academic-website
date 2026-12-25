@@ -5917,6 +5917,31 @@
    "src": "{1/} peer-reviewed publications · {2/} total research outputs.",
    "t": "{1/} publicaciones revisadas por pares · {2/} resultados de investigación en total.",
    "status": "ai-assisted"
+  },
+  "2cbe030fa210": {
+   "src": "Visit the course website{1} for Natural Language Processing{/1} {2}↗{/2}",
+   "t": "Visitar el sitio web del curso{1} «Natural Language Processing»{/1} {2}↗{/2}",
+   "status": "ai-assisted"
+  },
+  "96f44b3cc42b": {
+   "src": "COMP9066",
+   "t": "COMP9066",
+   "status": "ai-assisted"
+  },
+  "7a42535af242": {
+   "src": "Weekly lecture materials · Runnable labs · Reproducible results · Dataset and model catalogue",
+   "t": "Materiales de clase semanales · Prácticas ejecutables · Resultados reproducibles · Catálogo de datos y modelos",
+   "status": "ai-assisted"
+  },
+  "d2cb43a37b46": {
+   "src": "Dedicated course website for the MSc module COMP9066: a twelve-week course from text processing and n-gram models to transformers, large language models, retrieval-augmented generation, agentic AI, speech translation and multilingual evaluation, with weekly lecture slides, browser demos, and runnable labs with reproducible results.",
+   "t": "Sitio web específico de la asignatura de máster COMP9066: un curso de doce semanas que va del procesamiento de texto y los modelos de n-gramas a los transformers, los grandes modelos de lenguaje, la generación aumentada por recuperación, la IA agéntica, la traducción del habla y la evaluación multilingüe, con diapositivas semanales, demostraciones en el navegador y prácticas ejecutables con resultados reproducibles.",
+   "status": "ai-assisted"
+  },
+  "c1f3568cd2c2": {
+   "src": "{1}Natural Language Processing{/1} {2}— MSc module · Munster Technological University{/2}",
+   "t": "{1}Natural Language Processing{/1} {2}— Asignatura de máster · Munster Technological University{/2}",
+   "status": "ai-assisted"
   }
  }
 }

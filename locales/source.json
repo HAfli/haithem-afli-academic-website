@@ -5378,6 +5378,13 @@
     "teaching.html"
    ]
   },
+  "2cbe030fa210": {
+   "src": "Visit the course website{1} for Natural Language Processing{/1} {2}↗{/2}",
+   "pages": [
+    "index.html",
+    "teaching.html"
+   ]
+  },
   "324e4aaec349": {
    "src": "Find your path",
    "pages": [
@@ -5533,6 +5540,20 @@
    "pages": [
     "index.html",
     "research-vision.html"
+   ]
+  },
+  "94d1773bc1b2": {
+   "src": "Natural Language Processing",
+   "pages": [
+    "index.html",
+    "teaching.html"
+   ]
+  },
+  "96f44b3cc42b": {
+   "src": "COMP9066",
+   "pages": [
+    "index.html",
+    "teaching.html"
    ]
   },
   "9edcda75b657": {
@@ -8617,6 +8638,12 @@
     "teaching.html"
    ]
   },
+  "7a42535af242": {
+   "src": "Weekly lecture materials · Runnable labs · Reproducible results · Dataset and model catalogue",
+   "pages": [
+    "teaching.html"
+   ]
+  },
   "7e439c353ec8": {
    "src": "On this page",
    "pages": [
@@ -8649,12 +8676,6 @@
   },
   "94760614f953": {
    "src": "Research supervision at doctoral and Master's level is listed under {1}Supervision{/1}.",
-   "pages": [
-    "teaching.html"
-   ]
-  },
-  "94d1773bc1b2": {
-   "src": "Natural Language Processing",
    "pages": [
     "teaching.html"
    ]
@@ -8709,6 +8730,12 @@
   },
   "c29d8a572224": {
    "src": "Teaching and outreach in pictures",
+   "pages": [
+    "teaching.html"
+   ]
+  },
+  "d2cb43a37b46": {
+   "src": "Dedicated course website for the MSc module COMP9066: a twelve-week course from text processing and n-gram models to transformers, large language models, retrieval-augmented generation, agentic AI, speech translation and multilingual evaluation, with weekly lecture slides, browser demos, and runnable labs with reproducible results.",
    "pages": [
     "teaching.html"
    ]
@@ -9083,6 +9110,12 @@
   },
   "c1b768f6d568": {
    "src": "2025 — {1}ArabicNLP 2025 — winning PalmX system for Arabic cultural QA{/1}",
+   "pages": [
+    "theme-multilingual.html"
+   ]
+  },
+  "c1f3568cd2c2": {
+   "src": "{1}Natural Language Processing{/1} {2}— MSc module · Munster Technological University{/2}",
    "pages": [
     "theme-multilingual.html"
    ]

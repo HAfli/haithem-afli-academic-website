@@ -42,6 +42,18 @@
    "verified": "HTTP 200 and source repository HAfli/comp9085-ml-biology README, 2026-11-02"
   },
   {
+   "id": "comp9066",
+   "title": "Natural Language Processing",
+   "code": "COMP9066",
+   "full_title": "Natural Language Processing: from tokens to trustworthy language systems",
+   "kind": "MSc module · Munster Technological University",
+   "url": "https://hafli.github.io/comp9066-nlp/",
+   "description": "Dedicated course website for the MSc module COMP9066: a twelve-week course from text processing and n-gram models to transformers, large language models, retrieval-augmented generation, agentic AI, speech translation and multilingual evaluation, with weekly lecture slides, browser demos, and runnable labs with reproducible results.",
+   "resources": ["Weekly lecture materials", "Runnable labs", "Reproducible results", "Dataset and model catalogue"],
+   "theme": "multilingual",
+   "verified": "HTTP 200 and source repository HAfli/comp9066-nlp README, 2026-12-25"
+  },
+  {
    "id": "udaras-ai",
    "title": "Building AI Confidence in the Gaeltacht Workplace",
    "code": "Údarás na Gaeltachta",

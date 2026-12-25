@@ -1,7 +1,7 @@
 {
- "build_date": "2026-12-10",
+ "build_date": "2026-12-25",
  "base_url": "https://hafli.github.io/haithem-afli-academic-website",
- "duration_sec": 0.082,
+ "duration_sec": 0.091,
  "pages": [
   "about.html",
   "analytics-map.html",
@@ -557,6 +557,7 @@
   "https://doi.org/10.63317/583qrad7zvbi",
   "https://github.com/HAfli",
   "https://github.com/HAfli/haithem-afli-academic-website/blob/main/docs/research-assistant.md",
+  "https://hafli.github.io/comp9066-nlp/",
   "https://hafli.github.io/comp9085-ml-biology/",
   "https://hafli.github.io/cultural-adaptation-nlp/",
   "https://hafli.github.io/dynamic-nlp-evaluation/",
@@ -647,5 +648,5 @@
   "https://x.com/AfliHaithem"
  ],
  "broken_references": [],
- "total_site_bytes": 12681898
+ "total_site_bytes": 12684541
 }
