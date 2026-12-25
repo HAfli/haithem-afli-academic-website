@@ -5917,6 +5917,31 @@
    "src": "{1/} peer-reviewed publications · {2/} total research outputs.",
    "t": "Foilseacháin phiarmheasúnaithe: {1/} · Aschur taighde san iomlán: {2/}.",
    "status": "ai-assisted"
+  },
+  "2cbe030fa210": {
+   "src": "Visit the course website{1} for Natural Language Processing{/1} {2}↗{/2}",
+   "t": "Tabhair cuairt ar shuíomh gréasáin an chúrsa{1} ‘Natural Language Processing’{/1} {2}↗{/2}",
+   "status": "ai-assisted"
+  },
+  "96f44b3cc42b": {
+   "src": "COMP9066",
+   "t": "COMP9066",
+   "status": "ai-assisted"
+  },
+  "7a42535af242": {
+   "src": "Weekly lecture materials · Runnable labs · Reproducible results · Dataset and model catalogue",
+   "t": "Ábhar léachtaí seachtainiúil · Saotharlanna inrite · Torthaí in-atáirgthe · Catalóg sonraí agus samhlacha",
+   "status": "ai-assisted"
+  },
+  "d2cb43a37b46": {
+   "src": "Dedicated course website for the MSc module COMP9066: a twelve-week course from text processing and n-gram models to transformers, large language models, retrieval-augmented generation, agentic AI, speech translation and multilingual evaluation, with weekly lecture slides, browser demos, and runnable labs with reproducible results.",
+   "t": "Suíomh gréasáin cúrsa tiomnaithe don mhodúl MSc COMP9066: cúrsa dhá sheachtain déag ó phróiseáil téacs agus samhlacha n-gram go claochladáin, samhlacha móra teanga, giniúint arna méadú le haisghabháil, intleacht shaorga ghníomhaíoch, aistriúchán cainte agus meastóireacht ilteangach, le sleamhnáin léachta sheachtainiúla, taispeántais sa bhrabhsálaí, agus saotharlanna inrite le torthaí in-atáirgthe.",
+   "status": "ai-assisted"
+  },
+  "c1f3568cd2c2": {
+   "src": "{1}Natural Language Processing{/1} {2}— MSc module · Munster Technological University{/2}",
+   "t": "{1}Natural Language Processing{/1} {2}— Modúl MSc · Ollscoil Teicneolaíochta na Mumhan{/2}",
+   "status": "ai-assisted"
   }
  }
 }

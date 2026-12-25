@@ -5917,6 +5917,31 @@
    "src": "{1/} peer-reviewed publications · {2/} total research outputs.",
    "t": "同行评审论文 {1/} 篇 · 科研成果共 {2/} 项。",
    "status": "ai-assisted"
+  },
+  "2cbe030fa210": {
+   "src": "Visit the course website{1} for Natural Language Processing{/1} {2}↗{/2}",
+   "t": "访问课程网站{1}：“Natural Language Processing”{/1} {2}↗{/2}",
+   "status": "ai-assisted"
+  },
+  "96f44b3cc42b": {
+   "src": "COMP9066",
+   "t": "COMP9066",
+   "status": "ai-assisted"
+  },
+  "7a42535af242": {
+   "src": "Weekly lecture materials · Runnable labs · Reproducible results · Dataset and model catalogue",
+   "t": "每周课程资料 · 可运行的实验 · 可复现的结果 · 数据集与模型目录",
+   "status": "ai-assisted"
+  },
+  "d2cb43a37b46": {
+   "src": "Dedicated course website for the MSc module COMP9066: a twelve-week course from text processing and n-gram models to transformers, large language models, retrieval-augmented generation, agentic AI, speech translation and multilingual evaluation, with weekly lecture slides, browser demos, and runnable labs with reproducible results.",
+   "t": "硕士课程模块 COMP9066 的专门课程网站：为期十二周，从文本处理和 n-gram 模型讲到 Transformer、大语言模型、检索增强生成、智能体 AI、语音翻译和多语言评估，提供每周课程幻灯片、浏览器演示，以及可运行且结果可复现的实验。",
+   "status": "ai-assisted"
+  },
+  "c1f3568cd2c2": {
+   "src": "{1}Natural Language Processing{/1} {2}— MSc module · Munster Technological University{/2}",
+   "t": "{1}Natural Language Processing{/1} {2}— 硕士课程模块 · Munster Technological University{/2}",
+   "status": "ai-assisted"
   }
  }
 }

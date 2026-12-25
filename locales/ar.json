@@ -5917,6 +5917,31 @@
    "src": "{1/} peer-reviewed publications · {2/} total research outputs.",
    "t": "المنشورات المحكّمة: {1/} · إجمالي المخرجات البحثية: {2/}.",
    "status": "ai-assisted"
+  },
+  "2cbe030fa210": {
+   "src": "Visit the course website{1} for Natural Language Processing{/1} {2}↗{/2}",
+   "t": "زيارة موقع المقرر{1} «Natural Language Processing»{/1} {2}↖{/2}",
+   "status": "ai-assisted"
+  },
+  "96f44b3cc42b": {
+   "src": "COMP9066",
+   "t": "COMP9066",
+   "status": "ai-assisted"
+  },
+  "7a42535af242": {
+   "src": "Weekly lecture materials · Runnable labs · Reproducible results · Dataset and model catalogue",
+   "t": "مواد المحاضرات الأسبوعية · مختبرات قابلة للتشغيل · نتائج قابلة لإعادة الإنتاج · فهرس البيانات والنماذج",
+   "status": "ai-assisted"
+  },
+  "d2cb43a37b46": {
+   "src": "Dedicated course website for the MSc module COMP9066: a twelve-week course from text processing and n-gram models to transformers, large language models, retrieval-augmented generation, agentic AI, speech translation and multilingual evaluation, with weekly lecture slides, browser demos, and runnable labs with reproducible results.",
+   "t": "موقع مخصَّص لمقرر الماجستير COMP9066: مسار من اثني عشر أسبوعًا يبدأ بمعالجة النصوص ونماذج n-gram وصولًا إلى نماذج المحوِّلات والنماذج اللغوية الكبيرة والتوليد المعزَّز بالاسترجاع والذكاء الاصطناعي الوكيل وترجمة الكلام والتقييم متعدد اللغات، مع شرائح المحاضرات الأسبوعية وعروض تفاعلية في المتصفح ومختبرات قابلة للتشغيل بنتائج قابلة لإعادة الإنتاج.",
+   "status": "ai-assisted"
+  },
+  "c1f3568cd2c2": {
+   "src": "{1}Natural Language Processing{/1} {2}— MSc module · Munster Technological University{/2}",
+   "t": "{1}Natural Language Processing{/1} {2}— مقرر ماجستير · Munster Technological University{/2}",
+   "status": "ai-assisted"
   }
  }
 }
